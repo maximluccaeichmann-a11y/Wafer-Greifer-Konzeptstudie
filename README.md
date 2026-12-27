@@ -12,7 +12,7 @@ Anlass war ein [Video von Branch Education](https://www.youtube.com/watch?v=B248
 
 ## Inhalt
 
-- **Ablauf:** Zustandsübergangsdiagramme für [Wafer](abbildungen/abb1-wafer.png) und Greifer, einschließlich der Fehlerfälle
+- **Ablauf:** Zustandsübergangsdiagramme für [Wafer](abbildungen/abb1-wafer.png) und [Greifer](abbildungen/abb4-greifer.png), einschließlich der Fehlerfälle
 - **Ursachenanalyse:** Steuerung, Temperatur, Waferform und Verschleiß, bewertet nach Bedeutung, Auftretens- und Entdeckungswahrscheinlichkeit
 - **Auswertung:** Datenmatrix, die Messwerte möglichen Ursachen und Reaktionen zuordnet
 - **Messkonzept:** Drei senkrecht zueinander stehende Triangulationssensoren erfassen die Position des Greifers und vergleichen sie mit gespeicherten Sollwerten
